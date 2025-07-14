@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @MChandrahas
-- 👀 I’m interested in Cyber Security
-- 🌱 I’m currently learning MERN Stack
+- 👀 I’m interested in Software Development
+- 🌱 I’m currently learning AWS
 - 💞️ I’m looking to collaborate on any LLM projects
 
 
